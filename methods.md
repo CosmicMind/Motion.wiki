@@ -18,11 +18,11 @@ In the above code
  
 
 {% background(color: UIColor) %}
-## Background Color
+### Background Color
 
 The following describes how to animate the background color of any UIView or CALayer.
 
-### Struct
+#### Struct
 
 {% sample lang="swift" %}
 ```swift
