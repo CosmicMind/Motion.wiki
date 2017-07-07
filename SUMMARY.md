@@ -2,8 +2,9 @@
 
 ## Overview
 
-* [My Awesome API](README.md)
+* [Motion API](README.md)
 
 ## Methods
 
-* [Defining Methods](methods.md)
+* [Animations](methods.md)
+

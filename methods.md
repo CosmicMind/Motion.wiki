@@ -1,8 +1,8 @@
-# Defining Methods
+# Animations
 
-Methods allow you to smoothly display code examples in different languages.
+Animations are not only beautiful to look at, they also tell the story of your application. Motion aims to give the building blocks necessary to create stunning animations without much effort. Motion's animation API will make maintenance a breeze and changes even easier. Simply pass in animation structs with configurable parameters. Take a look at the following available animations: 
 
-{% method %}
+{% background(color: UIColor) %}
 ## My first method
 
 My first method exposes how to print a message in JavaScript and Go.
