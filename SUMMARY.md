@@ -2,9 +2,9 @@
 
 ## Overview
 
-* [Motion API](README.md)
+* [Motion](README.md)
 
-## Methods
+## API
 
 * [Animations](methods.md)
 

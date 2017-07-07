@@ -2,29 +2,21 @@
 
 Animations are not only beautiful to look at, they also tell the story of your application. Motion aims to give the building blocks necessary to create stunning animations without much effort. Motion's animation API will make maintenance a breeze and changes even easier. Simply pass in animation structs with configurable parameters. Take a look at the following available animations: 
 
+## MotionAnimation
+
+The basic setup of any animation is by accessing the **animate** method of a UIView or CALayer and pass in a list of MotionAnimation structs. MotionAnimation structs are configurable values that describe how to animate a property or group of properties. 
+ 
+
 {% background(color: UIColor) %}
-## My first method
+## Background Color
 
-My first method exposes how to print a message in JavaScript and Go.
+The following describes how to animate the background color of any UIView or CALayer.
 
-{% sample lang="js" %}
-Here is how to print a message to `stdout` using JavaScript.
+### Struct
 
-```js
-console.log('My first method');
+{% sample lang="swift" %}
+```swift
+.background(color: UIColor)
 ```
 
-{% sample lang="go" %}
-Here is how to print a message to `stdout` using Go.
-
-```go
-fmt.Println("My first method")
-```
-
-{% common %}
-Whatever language you are using, the result will be the same.
-
-```bash
-$ My first method
-```
 {% endmethod %}
