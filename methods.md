@@ -19,6 +19,8 @@ In the following section, you will learn the different animations and some very 
 
 ### Background Color
 
+![Background Color](http://www.cosmicmind.com/motion/animations/background_color.gif)
+
 #### Struct
 
 {% sample lang="swift" %}
@@ -28,11 +30,13 @@ In the following section, you will learn the different animations and some very 
 
 ### Corder Radius
 
+![Corner Radius](http://www.cosmicmind.com/motion/animations/corner_radius.gif)
+
 #### Struct
 
 {% sample lang="swift" %}
 ```swift
-.background(color: UIColor)
+.corner(radius: UIColor)
 ```
 
 
