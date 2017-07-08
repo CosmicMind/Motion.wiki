@@ -119,6 +119,50 @@ View fades to the given opacity.
 .border(width: CGFloat)
 ```
 
+### Shadow Path
+
+#### Struct
+
+{% sample lang="swift" %}
+```swift
+.depth(offset: CGSize, opacity: Float, radius: CGFloat)
+```
+
+{% sample lang="swift" %}
+```swift
+.depth(_ depth: (CGSize, Float, CGFloat))
+```
+
+### Depth
+
+#### Struct
+
+{% sample lang="swift" %}
+```swift
+.depth(offset: CGSize, opacity: Float, radius: CGFloat)
+```
+
+{% sample lang="swift" %}
+```swift
+.depth(_ depth: (CGSize, Float, CGFloat))
+```
+
+### Depth
+
+#### Struct
+
+{% sample lang="swift" %}
+```swift
+.depth(offset: CGSize, opacity: Float, radius: CGFloat)
+```
+
+{% sample lang="swift" %}
+```swift
+.depth(_ depth: (CGSize, Float, CGFloat))
+```
+
+
+
 ### Depth
 
 #### Struct
