@@ -249,6 +249,3 @@ View fades to the given opacity.
 ```swift
 .completion(_ execute: @escaping () -> Void)
 ```
-
-{% %}
-
