@@ -135,7 +135,7 @@ View fades to the given opacity.
 .border(width: CGFloat)
 ```
 
-### Border Width
+### Depth
 
 ![Border Color & Border Width](http://www.cosmicmind.com/motion/animations/border_color.gif)
 
