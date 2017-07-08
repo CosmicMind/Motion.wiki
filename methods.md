@@ -74,11 +74,21 @@ View fades to the given opacity.
 
 ### Rotate
 
+![Rotate](http://www.cosmicmind.com/motion/animations/rotate.gif)
+
 #### Struct
 
 {% sample lang="swift" %}
 ```swift
-.background(color: UIColor)
+.rotate(x: CGFloat = 0, y: CGFloat = 0, z: CGFloat = 0)
+```
+
+```swift    
+.rotate(_ point: CGPoint, z: CGFloat = 0)
+```
+
+```swift
+.rotate(_ z: CGFloat)
 ```
 
 
