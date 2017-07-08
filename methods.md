@@ -19,8 +19,6 @@ In the following section, you will learn the different animations and some very 
 
 ### Background Color
 
-The following describes how to animate the background color of any UIView or CALayer.
-
 #### Struct
 
 {% sample lang="swift" %}
