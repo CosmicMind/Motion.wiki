@@ -93,7 +93,9 @@ View fades to the given opacity.
 
 
 
-### Background Color
+### Size
+
+![Size](http://www.cosmicmind.com/motion/animations/size.gif)
 
 #### Struct
 
