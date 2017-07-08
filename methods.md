@@ -125,40 +125,25 @@ View fades to the given opacity.
 
 {% sample lang="swift" %}
 ```swift
-.depth(offset: CGSize, opacity: Float, radius: CGFloat)
+.shadow(path: CGPath)
 ```
 
-{% sample lang="swift" %}
-```swift
-.depth(_ depth: (CGSize, Float, CGFloat))
-```
-
-### Depth
+### Shadow Color
 
 #### Struct
 
 {% sample lang="swift" %}
 ```swift
-.depth(offset: CGSize, opacity: Float, radius: CGFloat)
+.shadow(color: UIColor)
 ```
 
-{% sample lang="swift" %}
-```swift
-.depth(_ depth: (CGSize, Float, CGFloat))
-```
-
-### Depth
+### Shadow Offset
 
 #### Struct
 
 {% sample lang="swift" %}
 ```swift
-.depth(offset: CGSize, opacity: Float, radius: CGFloat)
-```
-
-{% sample lang="swift" %}
-```swift
-.depth(_ depth: (CGSize, Float, CGFloat))
+.shadow(offset: CGSize)
 ```
 
 
