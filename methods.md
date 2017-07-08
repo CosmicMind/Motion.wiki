@@ -45,7 +45,7 @@ In the following section, you will learn the different animations and some very 
 
 #### Struct
 
-Fade In
+Guarantee that the view fades to 100% opacity.
 
 {% sample lang="swift" %}
 ```swift
