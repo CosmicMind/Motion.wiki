@@ -80,11 +80,11 @@ View fades to the given opacity.
 
 {% sample lang="swift" %}
 ```swift
-.rotate(x: CGFloat = 0, y: CGFloat = 0, z: CGFloat = 0)
+.rotate(x: CGFloat, y: CGFloat, z: CGFloat)
 ```
 
 ```swift    
-.rotate(_ point: CGPoint, z: CGFloat = 0)
+.rotate(_ point: CGPoint, z: CGFloat)
 ```
 
 ```swift
@@ -137,7 +137,7 @@ View fades to the given opacity.
 
 ### Depth
 
-![Border Color & Border Width](http://www.cosmicmind.com/motion/animations/border_color.gif)
+![Depth](http://www.cosmicmind.com/motion/animations/depth.gif)
 
 #### Struct
 
@@ -173,6 +173,123 @@ View fades to the given opacity.
 .scale(x: CGFloat, y: CGFloat, z: CGFloat)
 ```
 
+{% sample lang="swift" %}
+```swift
+.scale(_ xy: CGFloat)
+```
+
+### Spin
+
+![Spin](http://www.cosmicmind.com/motion/animations/spin.gif)
+
+#### Struct
+
+{% sample lang="swift" %}
+```swift
+.spin(x: CGFloat, y: CGFloat, z: CGFloat)
+```
+
+{% sample lang="swift" %}
+```swift
+.spin(_ point: CGPoint, z: CGFloat)
+```
+
+{% sample lang="swift" %}
+```swift
+.spin(_ z: CGFloat)
+```
+
+### Translate
+
+![Translate](http://www.cosmicmind.com/motion/animations/translate.gif)
+
+#### Struct
+
+{% sample lang="swift" %}
+```swift
+.translate(x: CGFloat, y: CGFloat, z: CGFloat)
+```
+
+{% sample lang="swift" %}
+```swift
+.translate(_ point: CGPoint, z: CGFloat)
+```
+
+### zPosition
+
+#### Struct
+
+{% sample lang="swift" %}
+```swift
+.zPosition(_ position: CGFloat)
+```
+
+### Delay
+
+#### Struct
+
+{% sample lang="swift" %}
+```swift
+.delay(_ time: TimeInterval)
+```
+
+### Duration
+
+#### Struct
+
+{% sample lang="swift" %}
+```swift
+.duration(_ time: TimeInterval)
+```
+
+### Timing Function
+
+#### Struct
+
+{% sample lang="swift" %}
+```swift
+.timingFunction(_ timingFunction: CAMediaTimingFunction)
+```
+
+{% sample lang="swift" %}
+```swift
+.timingFunction(type: CAMediaTimingFunctionType)
+```
+
+### Completion
+
+#### Struct
+
+{% sample lang="swift" %}
+```swift
+.completion(_ execute: @escaping () -> Void)
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -181,4 +298,3 @@ View fades to the given opacity.
 
 
 {% endmethod %}
-![Depth](http://www.cosmicmind.com/motion/animations/depth.gif)
