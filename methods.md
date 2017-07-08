@@ -1,18 +1,18 @@
 # Animations
 
-Animations are not only beautiful to look at, they also tell the story of your application. Motion aims to give the building blocks necessary to create stunning animations without much effort. Motion's animation API will make maintenance a breeze and changes even easier. Simply pass in animation structs with configurable parameters. Take a look at the following available animations: 
+Animations are not only beautiful to look at, they also tell the story of your application. Motion aims to give the building blocks necessary to create stunning animations without much effort. Motion's animation API will make maintenance a breeze and changes even easier. Simply pass in animation structs with configurable parameters. Take a look at the following available animations:
 
 ## MotionAnimation
 
-The basic setup of any animation is by accessing the **animate** method of a UIView or CALayer and pass in a list of MotionAnimation structs. MotionAnimation structs are configurable values that describe how to animate a property or group of properties. For example, changing the background color of a view while rotating 180 degrees would look like this in code: 
+The basic setup of any animation is by accessing the **animate** method of a UIView or CALayer and pass in a list of MotionAnimation structs. MotionAnimation structs are configurable values that describe how to animate a property or group of properties. For example, changing the background color of a view while rotating 180 degrees would look like this in code:
 
 ```swift
 let box = UIView(frame: CGRect(x: 0, y: 0, width: 100, height: 100))
 box.backgroundColor = .blue
-box.animate(.background(color: .red), .rotate(180), .delay(1)) 
+box.animate(.background(color: .red), .rotate(180), .delay(1))
 ```
 
-In the above code example, a box view is created with a width of 100, height of 100, and an initial background color of blue. Following the general creation of the view, the *Motion animate* method is passed *MotionAnimation structs* that tell the view to animate to a red background color and rotate 180 degrees after a delay of 1 second. That's pretty much the general idea of creating animations. 
+In the above code example, a box view is created with a width of 100, height of 100, and an initial background color of blue. Following the general creation of the view, the _Motion animate_ method is passed _MotionAnimation structs_ that tell the view to animate to a red background color and rotate 180 degrees after a delay of 1 second. That's pretty much the general idea of creating animations.
 
 In the following section, you will learn the different animations and some very helpful tools to control time and complexity of the animation.
 
@@ -68,7 +68,7 @@ View fades to the given opacity.
 .rotate(x: CGFloat, y: CGFloat, z: CGFloat)
 ```
 
-```swift    
+```swift
 .rotate(_ point: CGPoint, z: CGFloat)
 ```
 
@@ -156,16 +156,21 @@ View fades to the given opacity.
 .depth(offset: CGSize, opacity: Float, radius: CGFloat)
 ```
 
-```swift
-.depth(_ depth: (CGSize, Float, CGFloat))
+.depth\(\_ depth: \(CGSize, Float, CGFloat\)\)
 
-### Position
 
-#### Struct
 
-```swift
-.position(_ point: CGPoint)
-```
+\#\#\# Position
+
+
+
+\#\#\#\# Struct
+
+
+
+\`\`\`swift
+
+.position\(\_ point: CGPoint\)
 
 ### Scale
 
@@ -250,3 +255,6 @@ View fades to the given opacity.
 ```swift
 .completion(_ execute: @escaping () -> Void)
 ```
+
+
+
