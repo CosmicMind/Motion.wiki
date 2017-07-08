@@ -19,8 +19,6 @@ In the following section, you will learn the different animations and some very 
 
 ### Background Color
 
-![Background Color](http://www.cosmicmind.com/motion/animations/background_color.gif)
-
 #### Struct
 
 {% sample lang="swift" %}
@@ -30,8 +28,6 @@ In the following section, you will learn the different animations and some very 
 
 ### Corder Radius
 
-![Corner Radius](http://www.cosmicmind.com/motion/animations/corner_radius.gif)
-
 #### Struct
 
 {% sample lang="swift" %}
@@ -40,8 +36,6 @@ In the following section, you will learn the different animations and some very 
 ```
 
 ### Fade
-
-![Fade](http://www.cosmicmind.com/motion/animations/fade.gif)
 
 #### Struct
 
@@ -74,8 +68,6 @@ View fades to the given opacity.
 
 ### Rotate
 
-![Rotate](http://www.cosmicmind.com/motion/animations/rotate.gif)
-
 #### Struct
 
 {% sample lang="swift" %}
@@ -93,8 +85,6 @@ View fades to the given opacity.
 
 ### Size
 
-![Size](http://www.cosmicmind.com/motion/animations/size.gif)
-
 #### Struct
 
 {% sample lang="swift" %}
@@ -103,8 +93,6 @@ View fades to the given opacity.
 ```
 
 ### Spring
-
-![Spring](http://www.cosmicmind.com/motion/animations/spring.gif)
 
 #### Struct
 
@@ -115,8 +103,6 @@ View fades to the given opacity.
 
 ### Border Color
 
-![Border Color](http://www.cosmicmind.com/motion/animations/border_color.gif)
-
 #### Struct
 
 {% sample lang="swift" %}
@@ -126,8 +112,6 @@ View fades to the given opacity.
 
 ### Border Width
 
-![Border Width](http://www.cosmicmind.com/motion/animations/border_color.gif)
-
 #### Struct
 
 {% sample lang="swift" %}
@@ -136,8 +120,6 @@ View fades to the given opacity.
 ```
 
 ### Depth
-
-![Depth](http://www.cosmicmind.com/motion/animations/depth.gif)
 
 #### Struct
 
@@ -153,8 +135,6 @@ View fades to the given opacity.
 
 ### Position
 
-![Position](http://www.cosmicmind.com/motion/animations/position.gif)
-
 #### Struct
 
 {% sample lang="swift" %}
@@ -163,8 +143,6 @@ View fades to the given opacity.
 ```
 
 ### Scale
-
-![Scale](http://www.cosmicmind.com/motion/animations/scale.gif)
 
 #### Struct
 
@@ -179,8 +157,6 @@ View fades to the given opacity.
 ```
 
 ### Spin
-
-![Spin](http://www.cosmicmind.com/motion/animations/spin.gif)
 
 #### Struct
 
@@ -200,8 +176,6 @@ View fades to the given opacity.
 ```
 
 ### Translate
-
-![Translate](http://www.cosmicmind.com/motion/animations/translate.gif)
 
 #### Struct
 
