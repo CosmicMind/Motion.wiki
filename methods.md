@@ -126,7 +126,7 @@ View fades to the given opacity.
 
 ### Border Width
 
-![Border Color & Border Width](http://www.cosmicmind.com/motion/animations/border_color.gif)
+![Border Width](http://www.cosmicmind.com/motion/animations/border_color.gif)
 
 #### Struct
 
