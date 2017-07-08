@@ -6,7 +6,6 @@ Animations are not only beautiful to look at, they also tell the story of your a
 
 The basic setup of any animation is by accessing the **animate** method of a UIView or CALayer and pass in a list of MotionAnimation structs. MotionAnimation structs are configurable values that describe how to animate a property or group of properties. For example, changing the background color of a view while rotating 180 degrees would look like this in code: 
 
-{% lang="swift" %}
 ```swift
 let box = UIView(frame: CGRect(x: 0, y: 0, width: 100, height: 100))
 box.backgroundColor = .blue
