@@ -91,8 +91,6 @@ View fades to the given opacity.
 .rotate(_ z: CGFloat)
 ```
 
-
-
 ### Size
 
 ![Size](http://www.cosmicmind.com/motion/animations/size.gif)
@@ -104,9 +102,9 @@ View fades to the given opacity.
 .size(_ size: CGSize)
 ```
 
+### Spring
 
-
-### Background Color
+![Spring](http://www.cosmicmind.com/motion/animations/spring.gif)
 
 #### Struct
 
