@@ -158,15 +158,9 @@ View fades to the given opacity.
 
 .depth\(\_ depth: \(CGSize, Float, CGFloat\)\)
 
-
-
 \#\#\# Position
 
-
-
 \#\#\#\# Struct
-
-
 
 \`\`\`swift
 
