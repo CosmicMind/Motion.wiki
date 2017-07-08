@@ -26,4 +26,81 @@ In the following section, you will learn the different animations and some very 
 .background(color: UIColor)
 ```
 
+### Background Color
+
+#### Struct
+
+{% sample lang="swift" %}
+```swift
+.background(color: UIColor)
+```
+
+
+
+### Background Color
+
+#### Struct
+
+{% sample lang="swift" %}
+```swift
+.background(color: UIColor)
+```
+
+
+
+### Background Color
+
+#### Struct
+
+{% sample lang="swift" %}
+```swift
+.background(color: UIColor)
+```
+
+
+
+### Background Color
+
+#### Struct
+
+{% sample lang="swift" %}
+```swift
+.background(color: UIColor)
+```
+
+
+
+### Background Color
+
+#### Struct
+
+{% sample lang="swift" %}
+```swift
+.background(color: UIColor)
+```
+
+
+
+### Background Color
+
+#### Struct
+
+{% sample lang="swift" %}
+```swift
+.background(color: UIColor)
+```
+
+
+
+### Background Color
+
+#### Struct
+
+{% sample lang="swift" %}
+```swift
+.background(color: UIColor)
+```
+
+
+
 {% endmethod %}
