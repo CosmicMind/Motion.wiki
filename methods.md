@@ -146,7 +146,23 @@ View fades to the given opacity.
 .shadow(offset: CGSize)
 ```
 
+### Shadow Opacity
 
+#### Struct
+
+{% sample lang="swift" %}
+```swift
+.shadow(opacity: Float)
+```
+
+### Shadow Radius
+
+#### Struct
+
+{% sample lang="swift" %}
+```swift
+.shadow(radius: CGFloat)
+```
 
 ### Depth
 
@@ -160,7 +176,6 @@ View fades to the given opacity.
 {% sample lang="swift" %}
 ```swift
 .depth(_ depth: (CGSize, Float, CGFloat))
-```
 
 ### Position
 
