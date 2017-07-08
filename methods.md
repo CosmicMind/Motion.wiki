@@ -146,6 +146,11 @@ View fades to the given opacity.
 .depth(offset: CGSize, opacity: Float, radius: CGFloat)
 ```
 
+{% sample lang="swift" %}
+```swift
+.depth(_ depth: (CGSize, Float, CGFloat))
+```
+
 ### Border Width
 
 ![Border Color & Border Width](http://www.cosmicmind.com/motion/animations/border_color.gif)
