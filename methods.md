@@ -21,7 +21,6 @@ In the following section, you will learn the different animations and some very 
 
 #### Struct
 
-{% lang="swift" %}
 ```swift
 .background(color: UIColor)
 ```
@@ -30,7 +29,6 @@ In the following section, you will learn the different animations and some very 
 
 #### Struct
 
-{% lang="swift" %}
 ```swift
 .corner(radius: UIColor)
 ```
@@ -43,7 +41,6 @@ In the following section, you will learn the different animations and some very 
 
 View fades to 100% opacity.
 
-{% lang="swift" %}
 ```swift
 .fadeIn
 ```
@@ -52,7 +49,6 @@ View fades to 100% opacity.
 
 View fades to 0% opacity.
 
-{% lang="swift" %}
 ```swift
 .fadeOut
 ```
@@ -61,7 +57,6 @@ View fades to 0% opacity.
 
 View fades to the given opacity.
 
-{% lang="swift" %}
 ```swift
 .fade(_ opacity: Double)
 ```
@@ -70,7 +65,6 @@ View fades to the given opacity.
 
 #### Struct
 
-{% lang="swift" %}
 ```swift
 .rotate(x: CGFloat, y: CGFloat, z: CGFloat)
 ```
@@ -87,7 +81,6 @@ View fades to the given opacity.
 
 #### Struct
 
-{% lang="swift" %}
 ```swift
 .size(_ size: CGSize)
 ```
@@ -96,7 +89,6 @@ View fades to the given opacity.
 
 #### Struct
 
-{% lang="swift" %}
 ```swift
 .spring(stiffness: CGFloat, damping: CGFloat)
 ```
@@ -105,7 +97,6 @@ View fades to the given opacity.
 
 #### Struct
 
-{% lang="swift" %}
 ```swift
 .border(color: UIColor)
 ```
@@ -114,7 +105,6 @@ View fades to the given opacity.
 
 #### Struct
 
-{% lang="swift" %}
 ```swift
 .border(width: CGFloat)
 ```
@@ -123,7 +113,6 @@ View fades to the given opacity.
 
 #### Struct
 
-{% lang="swift" %}
 ```swift
 .shadow(path: CGPath)
 ```
@@ -132,7 +121,6 @@ View fades to the given opacity.
 
 #### Struct
 
-{% lang="swift" %}
 ```swift
 .shadow(color: UIColor)
 ```
@@ -141,7 +129,6 @@ View fades to the given opacity.
 
 #### Struct
 
-{% lang="swift" %}
 ```swift
 .shadow(offset: CGSize)
 ```
@@ -150,7 +137,6 @@ View fades to the given opacity.
 
 #### Struct
 
-{% lang="swift" %}
 ```swift
 .shadow(opacity: Float)
 ```
@@ -159,7 +145,6 @@ View fades to the given opacity.
 
 #### Struct
 
-{% lang="swift" %}
 ```swift
 .shadow(radius: CGFloat)
 ```
@@ -168,12 +153,10 @@ View fades to the given opacity.
 
 #### Struct
 
-{% lang="swift" %}
 ```swift
 .depth(offset: CGSize, opacity: Float, radius: CGFloat)
 ```
 
-{% lang="swift" %}
 ```swift
 .depth(_ depth: (CGSize, Float, CGFloat))
 
@@ -181,7 +164,6 @@ View fades to the given opacity.
 
 #### Struct
 
-{% lang="swift" %}
 ```swift
 .position(_ point: CGPoint)
 ```
@@ -190,12 +172,10 @@ View fades to the given opacity.
 
 #### Struct
 
-{% lang="swift" %}
 ```swift
 .scale(x: CGFloat, y: CGFloat, z: CGFloat)
 ```
 
-{% lang="swift" %}
 ```swift
 .scale(_ xy: CGFloat)
 ```
@@ -204,17 +184,14 @@ View fades to the given opacity.
 
 #### Struct
 
-{% lang="swift" %}
 ```swift
 .spin(x: CGFloat, y: CGFloat, z: CGFloat)
 ```
 
-{% lang="swift" %}
 ```swift
 .spin(_ point: CGPoint, z: CGFloat)
 ```
 
-{% lang="swift" %}
 ```swift
 .spin(_ z: CGFloat)
 ```
@@ -223,12 +200,10 @@ View fades to the given opacity.
 
 #### Struct
 
-{% lang="swift" %}
 ```swift
 .translate(x: CGFloat, y: CGFloat, z: CGFloat)
 ```
 
-{% lang="swift" %}
 ```swift
 .translate(_ point: CGPoint, z: CGFloat)
 ```
@@ -237,7 +212,6 @@ View fades to the given opacity.
 
 #### Struct
 
-{% lang="swift" %}
 ```swift
 .zPosition(_ position: CGFloat)
 ```
@@ -246,7 +220,6 @@ View fades to the given opacity.
 
 #### Struct
 
-{% lang="swift" %}
 ```swift
 .delay(_ time: TimeInterval)
 ```
@@ -255,7 +228,6 @@ View fades to the given opacity.
 
 #### Struct
 
-{% lang="swift" %}
 ```swift
 .duration(_ time: TimeInterval)
 ```
@@ -264,12 +236,10 @@ View fades to the given opacity.
 
 #### Struct
 
-{% lang="swift" %}
 ```swift
 .timingFunction(_ timingFunction: CAMediaTimingFunction)
 ```
 
-{% lang="swift" %}
 ```swift
 .timingFunction(type: CAMediaTimingFunctionType)
 ```
@@ -278,7 +248,6 @@ View fades to the given opacity.
 
 #### Struct
 
-{% lang="swift" %}
 ```swift
 .completion(_ execute: @escaping () -> Void)
 ```
