@@ -72,11 +72,7 @@ View fades to the given opacity.
 .fade(_ opacity: Double)
 ```
 
-
-
-
-
-### Background Color
+### Rotate
 
 #### Struct
 
