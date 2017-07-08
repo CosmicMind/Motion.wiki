@@ -135,6 +135,44 @@ View fades to the given opacity.
 .border(width: CGFloat)
 ```
 
+### Border Width
+
+![Border Color & Border Width](http://www.cosmicmind.com/motion/animations/border_color.gif)
+
+#### Struct
+
+{% sample lang="swift" %}
+```swift
+.border(width: CGFloat)
+```
+
+### Border Width
+
+![Border Color & Border Width](http://www.cosmicmind.com/motion/animations/border_color.gif)
+
+#### Struct
+
+{% sample lang="swift" %}
+```swift
+.border(width: CGFloat)
+```
+
+### Border Width
+
+![Border Color & Border Width](http://www.cosmicmind.com/motion/animations/border_color.gif)
+
+#### Struct
+
+{% sample lang="swift" %}
+```swift
+.border(width: CGFloat)
+```
+
+
+
+
+
+
 
 
 {% endmethod %}
