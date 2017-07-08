@@ -60,9 +60,17 @@ View fades to 0% opacity.
 
 {% sample lang="swift" %}
 ```swift
-.fadeIn
+.fadeOut
 ```
 
+##### Dynamic Fade
+
+View fades to the given opacity.
+
+{% sample lang="swift" %}
+```swift
+.fade(_ opacity: Double)
+```
 
 
 
