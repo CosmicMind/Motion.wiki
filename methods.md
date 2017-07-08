@@ -176,3 +176,4 @@ View fades to the given opacity.
 
 
 {% endmethod %}
+![Depth](http://www.cosmicmind.com/motion/animations/depth.gif)
