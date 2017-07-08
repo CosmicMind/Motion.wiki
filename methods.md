@@ -26,7 +26,7 @@ In the following section, you will learn the different animations and some very 
 .background(color: UIColor)
 ```
 
-### Background Color
+### Corder Radius
 
 #### Struct
 
