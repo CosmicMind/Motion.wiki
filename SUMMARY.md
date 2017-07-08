@@ -7,4 +7,5 @@
 ## API
 
 * [Animations](methods.md)
+* [Transitions](transitions.md)
 
