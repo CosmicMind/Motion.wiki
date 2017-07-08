@@ -110,7 +110,7 @@ View fades to the given opacity.
 
 {% sample lang="swift" %}
 ```swift
-.background(color: UIColor)
+.spring(stiffness: CGFloat, damping: CGFloat)
 ```
 
 
