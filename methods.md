@@ -39,15 +39,17 @@ In the following section, you will learn the different animations and some very 
 .corner(radius: UIColor)
 ```
 
+### Fade
 
-
-### Background Color
+![Fade](http://www.cosmicmind.com/motion/animations/fade.gif)
 
 #### Struct
 
+Fade In
+
 {% sample lang="swift" %}
 ```swift
-.background(color: UIColor)
+.fadeIn
 ```
 
 
