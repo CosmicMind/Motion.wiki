@@ -13,7 +13,9 @@ box.backgroundColor = .blue
 box.animate(.background(color: .red), .rotate(180), .delay(1)) 
 ```
 
-In the above code example, a box view is created with a width of 100, height of 100, and an initial background color of blue. Following the general creation of the view, the *Motion animate* method is passed *MotionAnimation structs* that tell the view to animate to a red background color and rotate 180 degrees after a delay of 1 second. That's pretty much the general idea of creating animations. In the following section, you will learn the different out of box animations and some very helpful tools to control time and complexity of the animation.
+In the above code example, a box view is created with a width of 100, height of 100, and an initial background color of blue. Following the general creation of the view, the *Motion animate* method is passed *MotionAnimation structs* that tell the view to animate to a red background color and rotate 180 degrees after a delay of 1 second. That's pretty much the general idea of creating animations. 
+
+In the following section, you will learn the different out of box animations and some very helpful tools to control time and complexity of the animation.
 
 ### Background Color
 
