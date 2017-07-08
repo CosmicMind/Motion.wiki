@@ -151,26 +151,26 @@ View fades to the given opacity.
 .depth(_ depth: (CGSize, Float, CGFloat))
 ```
 
-### Border Width
+### Position
 
-![Border Color & Border Width](http://www.cosmicmind.com/motion/animations/border_color.gif)
+![Position](http://www.cosmicmind.com/motion/animations/position.gif)
 
 #### Struct
 
 {% sample lang="swift" %}
 ```swift
-.border(width: CGFloat)
+.position(_ point: CGPoint)
 ```
 
-### Border Width
+### Scale
 
-![Border Color & Border Width](http://www.cosmicmind.com/motion/animations/border_color.gif)
+![Scale](http://www.cosmicmind.com/motion/animations/scale.gif)
 
 #### Struct
 
 {% sample lang="swift" %}
 ```swift
-.border(width: CGFloat)
+.scale(x: CGFloat, y: CGFloat, z: CGFloat)
 ```
 
 
