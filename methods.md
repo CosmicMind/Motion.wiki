@@ -143,7 +143,7 @@ View fades to the given opacity.
 
 {% sample lang="swift" %}
 ```swift
-.border(width: CGFloat)
+.depth(offset: CGSize, opacity: Float, radius: CGFloat)
 ```
 
 ### Border Width
