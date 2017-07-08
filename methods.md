@@ -113,20 +113,18 @@ View fades to the given opacity.
 .spring(stiffness: CGFloat, damping: CGFloat)
 ```
 
+### Border Color
 
-
-### Background Color
+![Border Color](http://www.cosmicmind.com/motion/animations/border_color.gif)
 
 #### Struct
 
 {% sample lang="swift" %}
 ```swift
-.background(color: UIColor)
+.border(color: UIColor)
 ```
 
-
-
-### Background Color
+### Border Width
 
 #### Struct
 
