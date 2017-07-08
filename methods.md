@@ -156,15 +156,17 @@ View fades to the given opacity.
 .depth(offset: CGSize, opacity: Float, radius: CGFloat)
 ```
 
+```swift
 .depth\(\_ depth: \(CGSize, Float, CGFloat\)\)
+```
 
-\#\#\# Position
+### Position
 
-\#\#\#\# Struct
+#### Struct
 
-\`\`\`swift
-
-.position\(\_ point: CGPoint\)
+```swift
+.position(_ point: CGPoint)
+```
 
 ### Scale
 
@@ -249,6 +251,3 @@ View fades to the given opacity.
 ```swift
 .completion(_ execute: @escaping () -> Void)
 ```
-
-{% %}
-
