@@ -6,6 +6,5 @@
 
 ## API
 
-* [Animations](methods.md)
+* [Animations](animations.md)
 * [Transitions](transitions.md)
-

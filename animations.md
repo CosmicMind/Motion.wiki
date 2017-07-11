@@ -9,16 +9,17 @@ The basic setup of any animation is by accessing the **animate** method of a UIV
 ```swift
 let box = UIView(frame: CGRect(x: 0, y: 0, width: 100, height: 100))
 box.backgroundColor = .blue
+
 box.animate(.background(color: .red), .rotate(180), .delay(1))
 ```
 
-In the above code example, a box view is created with a width of 100, height of 100, and an initial background color of blue. Following the general creation of the view, the _Motion animate_ method is passed _MotionAnimation structs_ that tell the view to animate to a red background color and rotate 180 degrees after a delay of 1 second. That's pretty much the general idea of creating animations.
+The above code example, a box view is created with a width of 100, height of 100, and an initial background color of blue. Following the general creation of the view, the _Motion animate_ method is passed _MotionAnimation structs_ that tell the view to animate to a red background color and rotate 180 degrees after a delay of 1 second. That's pretty much the general idea of creating animations.
 
 In the following section, you will learn the different animations and some very helpful tools to control time and complexity of the animation.
 
 ### Background Color
 
-#### Struct
+Animates a view's background color to the given color. 
 
 ```swift
 .background(color: UIColor)
@@ -26,7 +27,7 @@ In the following section, you will learn the different animations and some very 
 
 ### Corder Radius
 
-#### Struct
+Corner radius animations are generally used in transitions from one shape to another.
 
 ```swift
 .corner(radius: UIColor)
@@ -34,11 +35,11 @@ In the following section, you will learn the different animations and some very 
 
 ### Fade
 
-#### Struct
+There are three types of fade animations:
 
 ##### Fade In
 
-View fades to 100% opacity.
+A view's opacity is animated from its current value to a value of 1, which represents full visibility.
 
 ```swift
 .fadeIn
@@ -46,7 +47,7 @@ View fades to 100% opacity.
 
 ##### Fade Out
 
-View fades to 0% opacity.
+Animates a view's current opacity to 0, which removes the view's visibility.
 
 ```swift
 .fadeOut
@@ -54,7 +55,7 @@ View fades to 0% opacity.
 
 ##### Dynamic Fade
 
-View fades to the given opacity.
+Animates a view's current opacity to the given opacity.
 
 ```swift
 .fade(_ opacity: Double)
@@ -62,15 +63,27 @@ View fades to the given opacity.
 
 ### Rotate
 
-#### Struct
+There are three types of rotate animations:
+
+##### X Axis, Y Axis, Z Axis 
+
+The x, y, and z axis animation is a general purpose configuration.
 
 ```swift
 .rotate(x: CGFloat, y: CGFloat, z: CGFloat)
 ```
 
+##### Touch
+
+A point and z axis animation would generally be used when a user triggers a touch or gesture event. 
+
 ```swift
 .rotate(_ point: CGPoint, z: CGFloat)
 ```
+
+##### 2D
+
+A view's animation around the z axis creates a 2D perspective rotation.
 
 ```swift
 .rotate(_ z: CGFloat)
@@ -78,7 +91,7 @@ View fades to the given opacity.
 
 ### Size
 
-#### Struct
+Animates a view's size to the given size value.
 
 ```swift
 .size(_ size: CGSize)
@@ -86,7 +99,13 @@ View fades to the given opacity.
 
 ### Spring
 
-#### Struct
+You would typically use a spring animation to animate a view's position so that it appears to be pulled towards a target by a spring. The further the view is from the target, the greater the acceleration towards it is.
+
+Spring allows control over physically based attributes such as the spring's damping and stiffness.
+
+**stiffness** - The spring stiffness coefficient.
+
+**damping** - Defines how the spring’s motion should be damped due to the forces of friction.
 
 ```swift
 .spring(stiffness: CGFloat, damping: CGFloat)
@@ -94,15 +113,11 @@ View fades to the given opacity.
 
 ### Border Color
 
-#### Struct
-
 ```swift
 .border(color: UIColor)
 ```
 
 ### Border Width
-
-#### Struct
 
 ```swift
 .border(width: CGFloat)
@@ -110,15 +125,11 @@ View fades to the given opacity.
 
 ### Shadow Path
 
-#### Struct
-
 ```swift
 .shadow(path: CGPath)
 ```
 
 ### Shadow Color
-
-#### Struct
 
 ```swift
 .shadow(color: UIColor)
@@ -126,15 +137,11 @@ View fades to the given opacity.
 
 ### Shadow Offset
 
-#### Struct
-
 ```swift
 .shadow(offset: CGSize)
 ```
 
 ### Shadow Opacity
-
-#### Struct
 
 ```swift
 .shadow(opacity: Float)
@@ -142,15 +149,11 @@ View fades to the given opacity.
 
 ### Shadow Radius
 
-#### Struct
-
 ```swift
 .shadow(radius: CGFloat)
 ```
 
 ### Depth
-
-#### Struct
 
 ```swift
 .depth(offset: CGSize, opacity: Float, radius: CGFloat)
@@ -162,15 +165,11 @@ View fades to the given opacity.
 
 ### Position
 
-#### Struct
-
 ```swift
 .position(_ point: CGPoint)
 ```
 
 ### Scale
-
-#### Struct
 
 ```swift
 .scale(x: CGFloat, y: CGFloat, z: CGFloat)
@@ -181,8 +180,6 @@ View fades to the given opacity.
 ```
 
 ### Spin
-
-#### Struct
 
 ```swift
 .spin(x: CGFloat, y: CGFloat, z: CGFloat)
@@ -198,8 +195,6 @@ View fades to the given opacity.
 
 ### Translate
 
-#### Struct
-
 ```swift
 .translate(x: CGFloat, y: CGFloat, z: CGFloat)
 ```
@@ -210,15 +205,11 @@ View fades to the given opacity.
 
 ### zPosition
 
-#### Struct
-
 ```swift
 .zPosition(_ position: CGFloat)
 ```
 
 ### Delay
-
-#### Struct
 
 ```swift
 .delay(_ time: TimeInterval)
@@ -226,15 +217,11 @@ View fades to the given opacity.
 
 ### Duration
 
-#### Struct
-
 ```swift
 .duration(_ time: TimeInterval)
 ```
 
 ### Timing Function
-
-#### Struct
 
 ```swift
 .timingFunction(_ timingFunction: CAMediaTimingFunction)
@@ -245,8 +232,6 @@ View fades to the given opacity.
 ```
 
 ### Completion
-
-#### Struct
 
 ```swift
 .completion(_ execute: @escaping () -> Void)
