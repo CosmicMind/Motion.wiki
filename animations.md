@@ -160,7 +160,7 @@ Spring allows control over physically based attributes such as the spring's damp
 ```
 
 ```swift
-.depth\(\_ depth: \(CGSize, Float, CGFloat\)\)
+.depth(_ depth: (CGSize, Float, CGFloat))
 ```
 
 ### Position
