@@ -151,6 +151,14 @@ Animates a view equal to the distance given by a point and z value.
 .translate(_ point: CGPoint, z: CGFloat)
 ```
 
+### Position
+
+Animates a view's current position to the given point.
+
+```swift
+.position(_ point: CGPoint)
+```
+
 ### Fade
 
 ##### Fade In
@@ -217,10 +225,10 @@ Animates a view's current shadow offset to the given one.
 .shadow(offset: CGSize)
 ```
 
-If [Material](https://github.com/CosmicMind/Material) is being used, you can use the *Offset* type.
+If [Material](https://github.com/CosmicMind/Material) is being used, you can use the [Offset](https://github.com/CosmicMind/Material/blob/master/Sources/iOS/Offset.swift) type.
 
 ```swift
-.shadow(offset: CGSize)
+.shadow(offset: Offset)
 ```
 
 ### Shadow Opacity
@@ -241,12 +249,30 @@ Animates a view's current shadow radius to the given one.
 
 ### Depth
 
+Animates the views shadow offset, opacity, and radius, using raw values.
+
 ```swift
 .depth(offset: CGSize, opacity: Float, radius: CGFloat)
 ```
 
+Animates the views shadow offset, opacity, and radius, using a tuple.
+
 ```swift
 .depth(_ depth: (CGSize, Float, CGFloat))
+```
+
+If [Material](https://github.com/CosmicMind/Material) is being used, you can use the [Depth](https://github.com/CosmicMind/Material/blob/master/Sources/iOS/Depth.swift) enum or type.
+
+Animates the views shadow offset, opacity, and radius, using a DepthPreset enum value.
+
+```swift
+.depth(_ preset: DepthPreset)
+```
+
+Animates the views shadow offset, opacity, and radius, using a Depth instance.
+
+```swift
+.depth(_ depth: Depth)
 ```
 
 ### Spring
@@ -263,36 +289,42 @@ Spring allows control over physically based attributes such as the spring's damp
 .spring(stiffness: CGFloat, damping: CGFloat)
 ```
 
-### Position
-
-```swift
-.position(_ point: CGPoint)
-```
-
-### Delay
-
-```swift
-.delay(_ time: TimeInterval)
-```
-
 ### Duration
+
+The duration of the view's animation. If a duration of 0 is used, the value will be converted to 0.01, to give a close to zero value.
 
 ```swift
 .duration(_ time: TimeInterval)
 ```
 
+### Delay
+
+Delays the animation of a given view.
+
+```swift
+.delay(_ time: TimeInterval)
+```
+
 ### Timing Function
+
+Sets the view's timing function for the animation.
 
 ```swift
 .timingFunction(_ timingFunction: CAMediaTimingFunction)
 ```
 
-```swift
-.timingFunction(type: CAMediaTimingFunctionType)
-```
-
 ### Completion
+
+Creates a completion block handler that is executed once the animation is done.
 
 ```swift
 .completion(_ execute: @escaping () -> Void)
+```
+
+Another approach to using a completion handler is to pass in an Array of MotionAnimations and then add a callback handler to the end of the function call. For example:
+
+```swift
+view.animate([.delay(1), .duration(0.5), .translate(x: 50, y: 100), .background(color: Color.cyan.base)]) { [weak self] in
+	// Do something, animation has completed.
+}
 ```
