@@ -193,21 +193,9 @@ Animates a view's current size to the given size.
 .size(_ size: CGSize)
 ```
 
-### Spring
-
-You would typically use a spring animation to animate a view's position so that it appears to be pulled towards a target by a spring. The further the view is from the target, the greater the acceleration towards it is.
-
-Spring allows control over physically based attributes such as the spring's damping and stiffness.
-
-**stiffness** - The spring stiffness coefficient.
-
-**damping** - Defines how the spring’s motion should be damped due to the forces of friction.
-
-```swift
-.spring(stiffness: CGFloat, damping: CGFloat)
-```
-
 ### Shadow Path
+
+Animates a view's current shadow path to the given one.
 
 ```swift
 .shadow(path: CGPath)
@@ -215,11 +203,21 @@ Spring allows control over physically based attributes such as the spring's damp
 
 ### Shadow Color
 
+Animates a view's current shadow color to the given one.
+
 ```swift
 .shadow(color: UIColor)
 ```
 
 ### Shadow Offset
+
+Animates a view's current shadow offset to the given one.
+
+```swift
+.shadow(offset: CGSize)
+```
+
+If [Material](https://github.com/CosmicMind/Material) is being used, you can use the *Offset* type.
 
 ```swift
 .shadow(offset: CGSize)
@@ -227,11 +225,15 @@ Spring allows control over physically based attributes such as the spring's damp
 
 ### Shadow Opacity
 
+Animates a view's current shadow opacity to the given one.
+
 ```swift
 .shadow(opacity: Float)
 ```
 
 ### Shadow Radius
+
+Animates a view's current shadow radius to the given one.
 
 ```swift
 .shadow(radius: CGFloat)
@@ -247,16 +249,24 @@ Spring allows control over physically based attributes such as the spring's damp
 .depth(_ depth: (CGSize, Float, CGFloat))
 ```
 
+### Spring
+
+You would typically use a spring animation to animate a view's position so that it appears to be pulled towards a target by a spring. The further the view is from the target, the greater the acceleration towards it is.
+
+Spring allows control over physically based attributes such as the spring's damping and stiffness.
+
+**stiffness** - The spring stiffness coefficient.
+
+**damping** - Defines how the spring’s motion should be damped due to the forces of friction.
+
+```swift
+.spring(stiffness: CGFloat, damping: CGFloat)
+```
+
 ### Position
 
 ```swift
 .position(_ point: CGPoint)
-```
-
-### zPosition
-
-```swift
-.zPosition(_ position: CGFloat)
 ```
 
 ### Delay
