@@ -24,9 +24,10 @@ Motion offers a clean API to add animations to your views and layers. Simply pas
  
 ## Animations
 
-Motion offers a clean API to add animations to your views and layers. Simply pass in animation structs with configurable parameters. Take a look at some examples below: 
+Motion aims to give the building blocks necessary to create stunning animations without much effort. Motion's animation API will make maintenance a breeze and changes even easier. Simply pass in animation structs with configurable parameters. 
 
-[Download Sample Animations Project](https://github.com/CosmicMind/Samples/tree/development/Projects/Programmatic/Animations)
+* [API Documentation](https://cosmicmind.gitbooks.io/motion/content/animations.html) 
+* [Code Samples](https://github.com/CosmicMind/Samples/tree/development/Projects/Programmatic/Animations)
 
 | Background Color | Corder Radius | Fade | Rotate | Size | Spring |
 | --- | --- | --- | --- | --- | --- |
