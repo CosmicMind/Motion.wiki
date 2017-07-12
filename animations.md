@@ -25,59 +25,55 @@ box.animate(.background(color: .red), .rotate(180), .delay(1))
 
 The above code example, a box view is created with a width of 100, height of 100, and an initial background color of blue. Following the general creation of the view, the _Motion animate_ method is passed _MotionAnimation structs_ that tell the view to animate to a red background color and rotate 180 degrees after a delay of 1 second. That's pretty much the general idea of creating animations.
 
-In the following section, you will learn the different animations and some very helpful tools to control time and complexity of the animation.
+In the following section, you will learn the different animations and some very helpful tools to control time and complexity of an animation.
 
 ### Background Color
 
-Animates a view's background color to the given color. 
-
+Animates a view's current background color to the given color.
+	
 ```swift
 .background(color: UIColor)
 ```
 
+### Border Color
+
+Animates a view's current border color to the given color.
+
+```swift
+.border(color: UIColor)
+```
+
+### Border Width
+
+Animates a view's current border width to the given width.
+
+```swift
+.border(width: CGFloat)
+```
+
 ### Corder Radius
 
-Corner radius animations are generally used in transitions from one shape to another.
+Animates a view's current corner radius to the given radius.
 
 ```swift
-.corner(radius: UIColor)
+.corner(radius: CGFloat)
 ```
 
-### Fade
+### Transform
 
-There are three types of fade animations:
-
-##### Fade In
-
-A view's opacity is animated from its current value to a value of 1, which represents full visibility.
+Animates a view's current transform (perspective, scale, rotate) to the given one.
 
 ```swift
-.fadeIn
-```
-
-##### Fade Out
-
-Animates a view's current opacity to 0, which removes the view's visibility.
-
-```swift
-.fadeOut
-```
-
-##### Dynamic Fade
-
-Animates a view's current opacity to the given opacity.
-
-```swift
-.fade(_ opacity: Double)
+.transform(_ transform: CATransform3D)
 ```
 
 ### Rotate
 
-There are three types of rotate animations:
+Rotation animations rotate a view or layer around a given axis using 360 degree intervals. For example, rotating 180 degrees will rotate the view a half interval around a given axis.
 
 ##### X Axis, Y Axis, Z Axis 
 
-The x, y, and z axis animation is a general purpose configuration.
+Animates a view's current rotation to the given x, y, and z values. The x, y, and z axis animation is a general purpose configuration.
 
 ```swift
 .rotate(x: CGFloat, y: CGFloat, z: CGFloat)
@@ -85,7 +81,7 @@ The x, y, and z axis animation is a general purpose configuration.
 
 ##### Touch
 
-A point and z axis animation would generally be used when a user triggers a touch or gesture event. 
+Animates a view's current rotation to the given point and z value. A point and z axis animation would generally be used when a user triggers a touch or gesture event. 
 
 ```swift
 .rotate(_ point: CGPoint, z: CGFloat)
@@ -93,15 +89,105 @@ A point and z axis animation would generally be used when a user triggers a touc
 
 ##### 2D
 
-A view's animation around the z axis creates a 2D perspective rotation.
+Animates a view's rotation around the z axis, which is a 2D perspective.
 
 ```swift
 .rotate(_ z: CGFloat)
 ```
 
+### Spin
+
+Spin animations rotate a view or layer around a given axis using full circle intervals. For example, rotating 0.5 will rotate the view a half interval around a given axis.
+
+##### X Axis, Y Axis, Z Axis 
+
+Animates a view's current spin to the given x, y, and z values. The x, y, and z axis animation is a general purpose configuration.
+
+```swift
+.spin(x: CGFloat, y: CGFloat, z: CGFloat)
+```
+
+##### Touch
+
+Animates a view's current spin to the given point and z value. A point and z axis animation would generally be used when a user triggers a touch or gesture event.
+
+```swift
+.spin(_ point: CGPoint, z: CGFloat)
+```
+
+##### 2D
+
+Animates a view's spin around the z axis, which is a 2D perspective.
+
+```swift
+.spin(_ z: CGFloat)
+```
+
+### Scale
+
+Animates the view's current scale to the given x, y, and z scale values.
+
+```swift
+.scale(x: CGFloat, y: CGFloat, z: CGFloat)
+```
+
+Animates the view's current x & y scale to the given scale value.
+
+```swift
+.scale(_ xy: CGFloat)
+```
+
+### Translate
+
+Animates a view equal to the distance given by the x, y, and z values.
+
+```swift
+.translate(x: CGFloat, y: CGFloat, z: CGFloat)
+```
+
+Animates a view equal to the distance given by a point and z value.
+
+```swift
+.translate(_ point: CGPoint, z: CGFloat)
+```
+
+### Fade
+
+##### Fade In
+
+Fades the view in during an animation.
+
+```swift
+.fadeIn
+```
+
+##### Fade Out
+
+Fades the view out during an animation.
+
+```swift
+.fadeOut
+```
+
+##### Dynamic Fade
+
+Animates a view's current opacity to the given one.
+
+```swift
+.fade(_ opacity: Double)
+```
+
+### Z Position
+
+Animates a view's current zPosition to the given zPosition.
+
+```swift
+.zPosition(_ position: CGFloat)
+```
+
 ### Size
 
-Animates a view's size to the given size value.
+Animates a view's current size to the given size.
 
 ```swift
 .size(_ size: CGSize)
@@ -119,18 +205,6 @@ Spring allows control over physically based attributes such as the spring's damp
 
 ```swift
 .spring(stiffness: CGFloat, damping: CGFloat)
-```
-
-### Border Color
-
-```swift
-.border(color: UIColor)
-```
-
-### Border Width
-
-```swift
-.border(width: CGFloat)
 ```
 
 ### Shadow Path
@@ -177,40 +251,6 @@ Spring allows control over physically based attributes such as the spring's damp
 
 ```swift
 .position(_ point: CGPoint)
-```
-
-### Scale
-
-```swift
-.scale(x: CGFloat, y: CGFloat, z: CGFloat)
-```
-
-```swift
-.scale(_ xy: CGFloat)
-```
-
-### Spin
-
-```swift
-.spin(x: CGFloat, y: CGFloat, z: CGFloat)
-```
-
-```swift
-.spin(_ point: CGPoint, z: CGFloat)
-```
-
-```swift
-.spin(_ z: CGFloat)
-```
-
-### Translate
-
-```swift
-.translate(x: CGFloat, y: CGFloat, z: CGFloat)
-```
-
-```swift
-.translate(_ point: CGPoint, z: CGFloat)
 ```
 
 ### zPosition
