@@ -8,5 +8,5 @@
 
 ## API
 
-* [Animations](animations.md)
 * [Transitions](transitions.md)
+* [Animations](animations.md)
