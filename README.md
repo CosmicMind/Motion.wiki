@@ -14,9 +14,11 @@ Motion is designed for beginner to expert developers. For beginners, you will be
 
 ## Transitions
 
-Motion offers a clean API to add animations to your views and layers. Simply pass in animation structs with configurable parameters. Take a look at some examples below: 
+Motion makes transitions easier for developers using a declarative layer built on top of Apple's transition APIs. A `motionIdentifier` is used to link a source and destination view within different view controllers, which tells Motion to animate from a source view to a destination view during a transition.
 
-[Download Sample Transitions Project](https://github.com/CosmicMind/Samples/tree/development/Projects/Programmatic/Transitions)
+* [API Documentation](https://cosmicmind.gitbooks.io/motion/content/transitions.html) 
+* [View Controller Samples](https://github.com/CosmicMind/Samples/tree/development/Projects/Programmatic/Transitions)
+* [View Samples](https://github.com/CosmicMind/Samples/tree/development/Projects/Programmatic/TransitionsWithIdentifier)
 
 | Push | Slide | ZoomSlide | Cover | Page | Fade | Zoom |
 | --- | --- | --- | --- | --- | --- | --- |
