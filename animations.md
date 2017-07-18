@@ -30,7 +30,7 @@ In the following section, you will learn the different animations and some very 
 ### Background Color
 
 Animates a view's current background color to the given color.
-	
+
 ```swift
 .background(color: UIColor)
 ```
