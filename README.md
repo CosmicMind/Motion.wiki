@@ -75,7 +75,7 @@ class AppNavigationController: UINavigationController {
 }
 ```
 
-To add an automatic reverse transition, use `autoReverse`:
+To add an automatic reverse transition, use `autoReverse`.
 
 ```swift
 motionNavigationTransitionType = .autoReverse(presenting: .zoom)
@@ -98,7 +98,7 @@ Motion provides the building blocks necessary to create stunning animations with
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |![Border Color & Border Width](http://www.cosmicmind.com/motion/animations/border_color.gif) | ![Depth](http://www.cosmicmind.com/motion/animations/depth.gif) | ![Position](http://www.cosmicmind.com/motion/animations/position.gif) | ![Scale](http://www.cosmicmind.com/motion/animations/scale.gif) | ![Spin](http://www.cosmicmind.com/motion/animations/spin.gif) | ![Translate](http://www.cosmicmind.com/motion/animations/translate.gif) |
 
-### Example Usage: 
+### Example Usage
 
 ```swift
 let box = UIView(frame: CGRect(x: 0, y: 0, width: 100, height: 100))
@@ -129,9 +129,9 @@ In the above code example, a box view is created with a width of 100, height of 
 
 Visit the [Installation](https://cosmicmind.gitbooks.io/motion/content/installation.html) page to learn how to install Motion using [CocoaPods](http://cocoapods.org) and [Carthage](https://github.com/Carthage/Carthage).
 
-## Changelog
+## Change Log
 
-Motion is a growing project and will encounter changes throughout its development. It is recommended that the [Changelog](https://cosmicmind.gitbooks.io/motion/content/change_log.html) be reviewed prior to updating versions.
+Motion is a growing project and will encounter changes throughout its development. It is recommended that the [Change Log](https://cosmicmind.gitbooks.io/motion/content/change_log.html) be reviewed prior to updating versions.
 
 ## License
 
