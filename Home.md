@@ -49,7 +49,7 @@ orangeView.transition(.translate(x: -100))
 The above code snippet tells the source views in `view controller 1` to link to the destination views in `view controller 2` using the `motionIdentifier`. Animations may be added to views during a transition using the **transition** method. The *transition* method accepts MotionTransition structs that configure the view's animation. 
 
 * [Transitions API](https://cosmicmind.gitbooks.io/motion/content/transitions.html)
-* [Code Samples](https://github.com/CosmicMind/Samples/tree/development/Projects/Programmatic/TransitionsWithIdentifier)
+* [Code Samples](https://github.com/CosmicMind/Samples/tree/master/Projects/Programmatic/TransitionsWithIdentifier)
 
 ## UINavigationController, UITabBarController, and UIViewController Transitions
 
@@ -81,14 +81,14 @@ To add an automatic reverse transition, use `autoReverse`:
 motionNavigationTransitionType = .autoReverse(presenting: .zoom)
 ```
  
- * [Code Samples](https://github.com/CosmicMind/Samples/tree/development/Projects/Programmatic/Transitions)
+ * [Code Samples](https://github.com/CosmicMind/Samples/tree/master/Projects/Programmatic/Transitions)
  
 # Animations
 
 Motion provides the building blocks necessary to create stunning animations without much effort. Motion's animation API will make maintenance a breeze and changes even easier. To create an animation, use the **animate** method of a view or layer and pass in a list of MotionAnimation structs. MotionAnimation structs are configurable values that describe how to animate a property or group of properties.
 
 * [Animations API](https://cosmicmind.gitbooks.io/motion/content/animations.html) 
-* [Code Samples](https://github.com/CosmicMind/Samples/tree/development/Projects/Programmatic/Animations)
+* [Code Samples](https://github.com/CosmicMind/Samples/tree/master/Projects/Programmatic/Animations)
 
 | Background Color | Corder Radius | Fade | Rotate | Size | Spring |
 |:---:|:---:|:---:|:---:|:---:|:---:|
