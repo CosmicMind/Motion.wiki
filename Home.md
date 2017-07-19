@@ -1,54 +1,67 @@
-![Photos](http://www.cosmicmind.com/motion/projects/photos.gif)
-
 # Motion
 
 Welcome to **Motion,** a library used to create beautiful animations and transitions for views, layers, and view controllers.
 
-### What you will learn?
+![Photos](http://www.cosmicmind.com/motion/projects/photos.gif)
 
-Throughout the API documentation, you will learn the basics of getting started with Motion. You will be introduced to fundamental concepts and easy to use code snippets. More advanced topics will be covered in project specific articles.
+Take a look at a sample [Photos](https://github.com/CosmicMind/Samples/tree/master/Projects/Programmatic/Photos) project to get started. 
+
+* [Photos Sample](https://github.com/CosmicMind/Samples/tree/master/Projects/Programmatic/Photos)
 
 ### Who is this for?
 
-Motion is designed for beginner to expert developers. For beginners, you will be exposed to very powerful APIs that would take time and experience to develop on your own, and for experts, you will appreciate the time saved by using Motion.
- 
+Motion is designed for beginner to expert developers. For beginners, you will be exposed to very powerful APIs that would take time and experience to develop on your own, and experts will appreciate the time saved by using Motion.
+
+### What you will learn
+
+You will learn how to use Motion with a general introduction to fundamental concepts and easy to use code snippets. 
+
 # Transitions
 
-Motion makes transitions easier for developers using a declarative layer built on top of Apple's transition APIs. A `motionIdentifier` is used to link a source and destination view within different view controllers, which tells Motion to animate from a source view to a destination view during a transition. 
+Motion transitions a source view to a destination view using a linking identifier property named `motionIdentifier`.
 
-* [Code Samples](https://github.com/CosmicMind/Samples/tree/development/Projects/Programmatic/TransitionsWithIdentifier)
-
-| Match | Scale | Translate | Rotate | Arc |
+| Match | Translate | Rotate | Arc | Scale |
 |:---:|:---:|:---:|:---:|:---:|
-| ![Match](http://www.cosmicmind.com/motion/transitions_identifier/match.gif) | ![Scale](http://www.cosmicmind.com/motion/transitions_identifier/scale.gif) | ![Translate](http://www.cosmicmind.com/motion/transitions_identifier/translate.gif) | ![Rotate](http://www.cosmicmind.com/motion/transitions_identifier/rotate.gif) | ![Arc](http://www.cosmicmind.com/motion/transitions_identifier/arc.gif) |
+| ![Match](http://www.cosmicmind.com/motion/transitions_identifier/match.gif) |  ![Translate](http://www.cosmicmind.com/motion/transitions_identifier/translate.gif) | ![Rotate](http://www.cosmicmind.com/motion/transitions_identifier/rotate.gif) | ![Arc](http://www.cosmicmind.com/motion/transitions_identifier/arc.gif) | ![Scale](http://www.cosmicmind.com/motion/transitions_identifier/scale.gif) |
 
-## MotionTransition
+### Example Usage
 
-Motion transitions a source view to a destination view using a linking identifier property named `motionIdentifier` that is available on all views. Animations may be added to views during a transition using the **transition** method available on all views. The *transition* method accepts MotionTransition structs that configure the view's animation. 
-
-* [API Documentation](https://cosmicmind.gitbooks.io/motion/content/transitions.html) 
-
-For example: 
+An example of transitioning from one view controller to another with transitions:
 
 #### View Controller 1
 
 ```swift
-orangeView.motionIdentifier = "foo"
-greyView.motionIdentifier = "bar"
+greyView.motionIdentifier = "foo"
+orangeView.motionIdentifier = "bar"
 ```
 
 #### View Controller 2
 
 ```swift
 isMotionEnabled = true
-orangeView.motionIdentifier = "foo"
-greyView.motionIdentifier = "bar"
-greyView.transition(.translate(x: -100))
+greyView.motionIdentifier = "foo"
+orangeView.motionIdentifier = "bar"
+orangeView.transition(.translate(x: -100))
 ```
 
-## UINavigationController, UITabBarController, and UIViewController transitions
+The above code snippet tells the source views in `view controller 1` to link to the destination views in `view controller 2` using the `motionIdentifier`. Animations may be added to views during a transition using the **transition** method. The *transition* method accepts MotionTransition structs that configure the view's animation. 
 
-Motion offers default transitions that may be used by UINavigationControllers, UITabBarControllers, and presenting UIViewControllers. For example, to set a zoom transition:
+* [Transitions API](https://cosmicmind.gitbooks.io/motion/content/transitions.html)
+* [Code Samples](https://github.com/CosmicMind/Samples/tree/development/Projects/Programmatic/TransitionsWithIdentifier)
+
+## UINavigationController, UITabBarController, and UIViewController Transitions
+
+Motion offers default transitions that may be used by UINavigationControllers, UITabBarControllers, and presenting UIViewControllers.
+
+| Push | Slide | ZoomSlide | Cover | Page | Fade | Zoom |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| ![Push](http://www.cosmicmind.com/motion/transitions/push.gif)  | ![Slide](http://www.cosmicmind.com/motion/transitions/slide.gif)| ![Zoom Slide](http://www.cosmicmind.com/motion/transitions/zoom_slide.gif) | ![Cover](http://www.cosmicmind.com/motion/transitions/cover.gif) | ![Page](http://www.cosmicmind.com/motion/transitions/page_in.gif) | ![Fade](http://www.cosmicmind.com/motion/transitions/fade.gif) | ![Zoom](http://www.cosmicmind.com/motion/transitions/zoom.gif)|
+
+### Example Usage
+
+An example of transitioning from one view controller to another using a UINavigationController with a zoom transition:
+
+#### UINavigationController
 
 ```swift
 class AppNavigationController: UINavigationController {
@@ -60,23 +73,19 @@ class AppNavigationController: UINavigationController {
 }
 ```
 
-To add an automatic reverse transition, use the `autoReverse` enum value:
+To add an automatic reverse transition, use `autoReverse`:
 
 ```swift
 motionNavigationTransitionType = .autoReverse(presenting: .zoom)
 ```
-
-* [Code Samples](https://github.com/CosmicMind/Samples/tree/development/Projects/Programmatic/Transitions)
-
-| Push | Slide | ZoomSlide | Cover | Page | Fade | Zoom |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| ![Push](http://www.cosmicmind.com/motion/transitions/push.gif)  | ![Slide](http://www.cosmicmind.com/motion/transitions/slide.gif)| ![Zoom Slide](http://www.cosmicmind.com/motion/transitions/zoom_slide.gif) | ![Cover](http://www.cosmicmind.com/motion/transitions/cover.gif) | ![Page](http://www.cosmicmind.com/motion/transitions/page_in.gif) | ![Fade](http://www.cosmicmind.com/motion/transitions/fade.gif) | ![Zoom](http://www.cosmicmind.com/motion/transitions/zoom.gif)|
+ 
+ * [Code Samples](https://github.com/CosmicMind/Samples/tree/development/Projects/Programmatic/Transitions)
  
 # Animations
 
-Motion aims to give the building blocks necessary to create stunning animations without much effort. Motion's animation API will make maintenance a breeze and changes even easier. Simply pass in animation structs with configurable parameters. 
+Motion provides the building blocks necessary to create stunning animations without much effort. Motion's animation API will make maintenance a breeze and changes even easier. To create an animation, use the **animate** method of a view or layer and pass in a list of MotionAnimation structs. MotionAnimation structs are configurable values that describe how to animate a property or group of properties.
 
-* [API Documentation](https://cosmicmind.gitbooks.io/motion/content/animations.html) 
+* [Animations API](https://cosmicmind.gitbooks.io/motion/content/animations.html) 
 * [Code Samples](https://github.com/CosmicMind/Samples/tree/development/Projects/Programmatic/Animations)
 
 | Background Color | Corder Radius | Fade | Rotate | Size | Spring |
@@ -87,9 +96,7 @@ Motion aims to give the building blocks necessary to create stunning animations 
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |![Border Color & Border Width](http://www.cosmicmind.com/motion/animations/border_color.gif) | ![Depth](http://www.cosmicmind.com/motion/animations/depth.gif) | ![Position](http://www.cosmicmind.com/motion/animations/position.gif) | ![Scale](http://www.cosmicmind.com/motion/animations/scale.gif) | ![Spin](http://www.cosmicmind.com/motion/animations/spin.gif) | ![Translate](http://www.cosmicmind.com/motion/animations/translate.gif) |
 
-## MotionAnimation
-
-The basic setup of any animation is by accessing the **animate** method of a UIView or CALayer and pass in a list of MotionAnimation structs. MotionAnimation structs are configurable values that describe how to animate a property or group of properties. For example, changing the background color of a view while rotating 180 degrees would look like this in code:
+### Example Usage: 
 
 ```swift
 let box = UIView(frame: CGRect(x: 0, y: 0, width: 100, height: 100))
@@ -98,9 +105,7 @@ box.backgroundColor = .blue
 box.animate(.background(color: .red), .rotate(180), .delay(1))
 ```
 
-The above code example, a box view is created with a width of 100, height of 100, and an initial background color of blue. Following the general creation of the view, the _Motion animate_ method is passed _MotionAnimation structs_ that tell the view to animate to a red background color and rotate 180 degrees after a delay of 1 second. That's pretty much the general idea of creating animations.
-
-In the following section, you will learn the different animations and some very helpful tools to control time and complexity of an animation.
+In the above code example, a box view is created with a width of 100, height of 100, and an initial background color of blue. Following the general creation of the view, the _Motion animate_ method is passed _MotionAnimation structs_ that tell the view to animate to a red background color and rotate 180 degrees after a delay of 1 second. That's pretty much the general idea of creating animations.
 
 ## Requirements
 
@@ -120,11 +125,11 @@ In the following section, you will learn the different animations and some very 
 > **Embedded frameworks require a minimum deployment target of iOS 8.**
 > - [Download Motion](https://github.com/CosmicMind/Motion/archive/master.zip)
 
-Visit the [Installation](https://github.com/CosmicMind/Motion/wiki/Installation) page to learn how to install Motion using [CocoaPods](http://cocoapods.org) and [Carthage](https://github.com/Carthage/Carthage).
+Visit the [Installation](https://cosmicmind.gitbooks.io/motion/content/installation.html) page to learn how to install Motion using [CocoaPods](http://cocoapods.org) and [Carthage](https://github.com/Carthage/Carthage).
 
 ## Changelog
 
-Motion is a growing project and will encounter changes throughout its development. It is recommended that the [Changelog](https://github.com/CosmicMind/Motion/wiki/Changelog) be reviewed prior to updating versions.
+Motion is a growing project and will encounter changes throughout its development. It is recommended that the [Changelog](https://cosmicmind.gitbooks.io/motion/content/change_log.html) be reviewed prior to updating versions.
 
 ## License
 
