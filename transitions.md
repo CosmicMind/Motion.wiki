@@ -8,7 +8,7 @@ Motion makes transitions easier for developers using a declarative layer built o
 | --- | --- | --- | --- | --- |
 | ![Match](http://www.cosmicmind.com/motion/transitions_identifier/match.gif) | ![Scale](http://www.cosmicmind.com/motion/transitions_identifier/scale.gif) | ![Translate](http://www.cosmicmind.com/motion/transitions_identifier/translate.gif) | ![Rotate](http://www.cosmicmind.com/motion/transitions_identifier/rotate.gif) | ![Arc](http://www.cosmicmind.com/motion/transitions_identifier/arc.gif) |
 
-## Transitions
+## MotionTransition
 
 Motion transitions a source view to a destination view using a linking identifier property named `motionIdentifier` that is available on all views. Animations may be added to views during a transition using the **transition** method available on all views. The *transition* method accepts MotionTransition structs that configure the view's animation. 
 
@@ -55,8 +55,6 @@ motionNavigationTransitionType = .autoReverse(presenting: .zoom)
 | Push | Slide | ZoomSlide | Cover | Page | Fade | Zoom |
 | --- | --- | --- | --- | --- | --- | --- |
 | ![Push](http://www.cosmicmind.com/motion/transitions/push.gif)  | ![Slide](http://www.cosmicmind.com/motion/transitions/slide.gif)| ![Zoom Slide](http://www.cosmicmind.com/motion/transitions/zoom_slide.gif) | ![Cover](http://www.cosmicmind.com/motion/transitions/cover.gif) | ![Page](http://www.cosmicmind.com/motion/transitions/page_in.gif) | ![Fade](http://www.cosmicmind.com/motion/transitions/fade.gif) | ![Zoom](http://www.cosmicmind.com/motion/transitions/zoom.gif)|
-
-## MotionTransition
 
 ### Motion Identifier
 
