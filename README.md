@@ -6,7 +6,7 @@ Welcome to **Motion,** a library used to create beautiful animations and transit
 
 Take a look at a sample [Photos](https://github.com/CosmicMind/Samples/tree/master/Projects/Programmatic/Photos) project to get started.
 
-![Photos](http://www.cosmicmind.com/motion/projects/photos.gif)
+![Photos](http://www.cosmicmind.com/motion/projects/photos_sample.gif)
 
 * [Photos Sample](https://github.com/CosmicMind/Samples/tree/master/Projects/Programmatic/Photos)
 
