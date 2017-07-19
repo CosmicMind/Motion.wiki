@@ -5,7 +5,7 @@ Motion makes transitions easier for developers using a declarative layer built o
 * [Code Samples](https://github.com/CosmicMind/Samples/tree/development/Projects/Programmatic/TransitionsWithIdentifier)
 
 | Match | Scale | Translate | Rotate | Arc |
-| --- | --- | --- | --- | --- |
+|:---:|:---:|:---:|:---:|:---:|
 | ![Match](http://www.cosmicmind.com/motion/transitions_identifier/match.gif) | ![Scale](http://www.cosmicmind.com/motion/transitions_identifier/scale.gif) | ![Translate](http://www.cosmicmind.com/motion/transitions_identifier/translate.gif) | ![Rotate](http://www.cosmicmind.com/motion/transitions_identifier/rotate.gif) | ![Arc](http://www.cosmicmind.com/motion/transitions_identifier/arc.gif) |
 
 ## MotionTransition
@@ -53,7 +53,7 @@ motionNavigationTransitionType = .autoReverse(presenting: .zoom)
 * [Code Samples](https://github.com/CosmicMind/Samples/tree/development/Projects/Programmatic/Transitions)
 
 | Push | Slide | ZoomSlide | Cover | Page | Fade | Zoom |
-| --- | --- | --- | --- | --- | --- | --- |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | ![Push](http://www.cosmicmind.com/motion/transitions/push.gif)  | ![Slide](http://www.cosmicmind.com/motion/transitions/slide.gif)| ![Zoom Slide](http://www.cosmicmind.com/motion/transitions/zoom_slide.gif) | ![Cover](http://www.cosmicmind.com/motion/transitions/cover.gif) | ![Page](http://www.cosmicmind.com/motion/transitions/page_in.gif) | ![Fade](http://www.cosmicmind.com/motion/transitions/fade.gif) | ![Zoom](http://www.cosmicmind.com/motion/transitions/zoom.gif)|
 
 ### Motion Identifier

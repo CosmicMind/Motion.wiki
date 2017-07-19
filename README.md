@@ -17,7 +17,7 @@ Motion makes transitions easier for developers using a declarative layer built o
 * [Code Samples](https://github.com/CosmicMind/Samples/tree/development/Projects/Programmatic/TransitionsWithIdentifier)
 
 | Match | Scale | Translate | Rotate | Arc |
-| --- | --- | --- | --- | --- |
+|:---:|:---:|:---:|:---:|:---:|
 | ![Match](http://www.cosmicmind.com/motion/transitions_identifier/match.gif) | ![Scale](http://www.cosmicmind.com/motion/transitions_identifier/scale.gif) | ![Translate](http://www.cosmicmind.com/motion/transitions_identifier/translate.gif) | ![Rotate](http://www.cosmicmind.com/motion/transitions_identifier/rotate.gif) | ![Arc](http://www.cosmicmind.com/motion/transitions_identifier/arc.gif) |
 
 ## MotionTransition
@@ -67,7 +67,7 @@ motionNavigationTransitionType = .autoReverse(presenting: .zoom)
 * [Code Samples](https://github.com/CosmicMind/Samples/tree/development/Projects/Programmatic/Transitions)
 
 | Push | Slide | ZoomSlide | Cover | Page | Fade | Zoom |
-| --- | --- | --- | --- | --- | --- | --- |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | ![Push](http://www.cosmicmind.com/motion/transitions/push.gif)  | ![Slide](http://www.cosmicmind.com/motion/transitions/slide.gif)| ![Zoom Slide](http://www.cosmicmind.com/motion/transitions/zoom_slide.gif) | ![Cover](http://www.cosmicmind.com/motion/transitions/cover.gif) | ![Page](http://www.cosmicmind.com/motion/transitions/page_in.gif) | ![Fade](http://www.cosmicmind.com/motion/transitions/fade.gif) | ![Zoom](http://www.cosmicmind.com/motion/transitions/zoom.gif)|
  
 # Animations
@@ -78,11 +78,11 @@ Motion aims to give the building blocks necessary to create stunning animations 
 * [Code Samples](https://github.com/CosmicMind/Samples/tree/development/Projects/Programmatic/Animations)
 
 | Background Color | Corder Radius | Fade | Rotate | Size | Spring |
-| --- | --- | --- | --- | --- | --- |
+|:---:|:---:|:---:|:---:|:---:|:---:|
 | ![Background Color](http://www.cosmicmind.com/motion/animations/background_color.gif) | ![Corner Radius](http://www.cosmicmind.com/motion/animations/corner_radius.gif) | ![Fade](http://www.cosmicmind.com/motion/animations/fade.gif) | ![Rotate](http://www.cosmicmind.com/motion/animations/rotate.gif) | ![Size](http://www.cosmicmind.com/motion/animations/size.gif) | ![Spring](http://www.cosmicmind.com/motion/animations/spring.gif) |
 
 | Border Color & Border Width | Depth | Position | Scale | Spin | Translate |
-| --- | --- | --- | --- | --- | --- |
+|:---:|:---:|:---:|:---:|:---:|:---:|
 |![Border Color & Border Width](http://www.cosmicmind.com/motion/animations/border_color.gif) | ![Depth](http://www.cosmicmind.com/motion/animations/depth.gif) | ![Position](http://www.cosmicmind.com/motion/animations/position.gif) | ![Scale](http://www.cosmicmind.com/motion/animations/scale.gif) | ![Spin](http://www.cosmicmind.com/motion/animations/spin.gif) | ![Translate](http://www.cosmicmind.com/motion/animations/translate.gif) |
 
 ## MotionAnimation
