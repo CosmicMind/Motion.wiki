@@ -6,7 +6,7 @@ Motion makes transitions easier for developers using a declarative layer built o
 
 | Match | Scale | Translate | Rotate | Arc |
 | --- | --- | --- | --- | --- |
-| ![Match](http://www.cosmicmind.com/motion/transition_identifier/match.gif) | ![Scale](http://www.cosmicmind.com/motion/transition_identifier/scale.gif) | ![Translate](http://www.cosmicmind.com/motion/transition_identifier/translate.gif) | ![Rotate](http://www.cosmicmind.com/motion/transition_identifier/rotate.gif) | ![Arc](http://www.cosmicmind.com/motion/transition_identifier/arc.gif) |
+| ![Match](http://www.cosmicmind.com/motion/transitions_identifier/match.gif) | ![Scale](http://www.cosmicmind.com/motion/transitions_identifier/scale.gif) | ![Translate](http://www.cosmicmind.com/motion/transitions_identifier/translate.gif) | ![Rotate](http://www.cosmicmind.com/motion/transitions_identifier/rotate.gif) | ![Arc](http://www.cosmicmind.com/motion/transitions_identifier/arc.gif) |
 
 ## Transitions
 
