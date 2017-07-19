@@ -2,11 +2,11 @@
 
 Welcome to **Motion,** a library used to create beautiful animations and transitions for views, layers, and view controllers.
 
+## Photos Sample
+
+Take a look at a sample [Photos](https://github.com/CosmicMind/Samples/tree/master/Projects/Programmatic/Photos) sample project to get started.
 
 ![Photos](http://www.cosmicmind.com/motion/projects/photos.gif)
-
-
-Take a look at a sample [Photos](https://github.com/CosmicMind/Samples/tree/master/Projects/Programmatic/Photos) project to get started. 
 
 * [Photos Sample](https://github.com/CosmicMind/Samples/tree/master/Projects/Programmatic/Photos)
 
