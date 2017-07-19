@@ -1,3 +1,5 @@
+![Photos](http://www.cosmicmind.com/motion/projects/photos.gif)
+
 # Motion
 
 Welcome to **Motion,** a library used to create beautiful animations and transitions for views, layers, and view controllers.
