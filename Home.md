@@ -48,7 +48,7 @@ orangeView.transition(.translate(x: -100))
 
 The above code snippet tells the source views in `view controller 1` to link to the destination views in `view controller 2` using the `motionIdentifier`. Animations may be added to views during a transition using the **transition** method. The *transition* method accepts MotionTransition structs that configure the view's animation. 
 
-* [Transitions API](https://cosmicmind.gitbooks.io/motion/content/transitions.html)
+* [MotionTransition API](https://cosmicmind.gitbooks.io/motion/content/motion_transition_api.html)
 * [Code Samples](https://github.com/CosmicMind/Samples/tree/master/Projects/Programmatic/TransitionsWithIdentifier)
 
 ## UINavigationController, UITabBarController, and UIViewController Transitions
@@ -80,15 +80,12 @@ To add an automatic reverse transition, use `autoReverse`.
 ```swift
 motionNavigationTransitionType = .autoReverse(presenting: .zoom)
 ```
- 
- * [Code Samples](https://github.com/CosmicMind/Samples/tree/master/Projects/Programmatic/Transitions)
+
+* [Code Samples](https://github.com/CosmicMind/Samples/tree/master/Projects/Programmatic/Transitions)
  
 # Animations
 
 Motion provides the building blocks necessary to create stunning animations without much effort. Motion's animation API will make maintenance a breeze and changes even easier. To create an animation, use the **animate** method of a view or layer and pass in a list of MotionAnimation structs. MotionAnimation structs are configurable values that describe how to animate a property or group of properties.
-
-* [Animations API](https://cosmicmind.gitbooks.io/motion/content/animations.html) 
-* [Code Samples](https://github.com/CosmicMind/Samples/tree/master/Projects/Programmatic/Animations)
 
 | Background Color | Corder Radius | Fade | Rotate | Size | Spring |
 |:---:|:---:|:---:|:---:|:---:|:---:|
@@ -108,6 +105,9 @@ box.animate(.background(color: .red), .rotate(180), .delay(1))
 ```
 
 In the above code example, a box view is created with a width of 100, height of 100, and an initial background color of blue. Following the general creation of the view, the _Motion animate_ method is passed _MotionAnimation structs_ that tell the view to animate to a red background color and rotate 180 degrees after a delay of 1 second. That's pretty much the general idea of creating animations.
+
+* [MotionAnimation API](https://cosmicmind.gitbooks.io/motion/content/motion_animation_api.html)
+* [Code Samples](https://github.com/CosmicMind/Samples/tree/master/Projects/Programmatic/Animations)
 
 ## Requirements
 

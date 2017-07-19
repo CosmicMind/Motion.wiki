@@ -1,0 +1,6 @@
+## 1.1.0
+
+* [issue-5](https://github.com/CosmicMind/Motion/issues/5): Added the ability to add custom timing functions. 
+* [issue-4](https://github.com/CosmicMind/Motion/issues/4): Fixed an issue where a white flash occurred when pushing/popping a view controller.
+* [issue-8](https://github.com/CosmicMind/Motion/issues/8): Added the ability to add animation immediately. 
+* [issue-6](https://github.com/CosmicMind/Motion/issues/6): Added the ability to animate views that are not paired.
