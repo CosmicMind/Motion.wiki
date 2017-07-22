@@ -1,3 +1,7 @@
+## 1.1.1
+
+* Added Motion logo to README.
+
 ## 1.1.0
 
 * [issue-5](https://github.com/CosmicMind/Motion/issues/5): Added the ability to add custom timing functions. 
