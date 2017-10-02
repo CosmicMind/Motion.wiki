@@ -1,3 +1,8 @@
+## 1.2.0
+
+* Updated to `Swift 4`.
+* Fixed a couple memory leaks.
+
 ## 1.1.2
 
 * Minor internal updates.
