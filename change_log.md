@@ -1,3 +1,7 @@
+## 1.2.1
+
+* Submodule access rights update for [Material](https://github.com/CosmicMind/Material).
+
 ## 1.2.0
 
 * Updated to `Swift 4`.
